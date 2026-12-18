@@ -5,6 +5,19 @@
   ],
   "releases": [
     {
+      "version": "1.27",
+      "date": "2026-12-18",
+      "title": "Natale e neve interattiva su Android",
+      "commit": null,
+      "changes": [
+        "Inclusa nel pacchetto Android la nuova neve: cumuli con volume, distacco con gravita e deposito sui riquadri inferiori.",
+        "Neve spazzabile con il tocco e il puntatore, distacco quando si scorre o cambia la pagina.",
+        "Luci, palline e logo natalizio con cappello grande anche per Android.",
+        "Decorazioni senza intercettare tocchi e clic, movimento ridotto rispettato; Natale termina il 31 dicembre, ora di Roma."
+      ],
+      "webUpdates": []
+    },
+    {
       "version": "1.26",
       "date": "2026-11-05",
       "title": "Atleti Wix e residuo abbonamenti",
@@ -25,7 +38,8 @@
             "Tema natalizio verde abete, rosso e oro, logo con cappello, luci e palline decorative.",
             "Neve leggera che cade e si accumula sui bordi dei riquadri; scorrendo si libera e il puntatore la sposta.",
             "Decorazioni senza intercettare tocchi e clic, animazioni ridotte sui cellulari e disattivate con movimento ridotto.",
-            "Rimozione del tema Natale il 31 dicembre a mezzanotte, fuso Roma."
+            "Rimozione del tema Natale il 31 dicembre a mezzanotte, fuso Roma.",
+            "Neve ispirata a Snowfall: cumuli sfumati, distacco con gravità e slancio, nuovo deposito sui bordi inferiori e rispetto dei bordi coperti."
           ]
         },
         {
