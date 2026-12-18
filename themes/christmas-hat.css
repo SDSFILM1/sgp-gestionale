@@ -18,4 +18,36 @@ html,body,#root{background-color:#f0f6f2}
 .brand .monogram{background:#fffaf0 url('./christmas-hat-192.png') center/contain no-repeat;width:60px;height:60px;min-width:60px;padding:0;border-radius:14px;font-size:0!important;letter-spacing:0;box-shadow:0 2px 8px #102e251c}
 .brand .monogram span,.brand .monogram:before,.brand .monogram:after{display:none!important}
 .welcome-panel{background:linear-gradient(115deg,#e5f1e8ed,#fcf4dded);border-color:#d5e4d8}
-@media(max-width:800px){.brand .monogram{width:44px;height:44px;min-width:44px;border-radius:10px}}
+@media(max-width:800px){.brand .monogram{width:44px;height:44px;min-width:44px;border-radius:10px}}/* Christmas magic: decoration never captures input or changes control geometry. */
+.christmas-magic{--blue:#16634e;--navy:#173e35;--red:#b72b3d;--line:#dce7dc}
+.christmas-magic .main,.christmas-magic .login-shell{background-color:#f5f8f3;background-image:radial-gradient(ellipse at 95% 0%,#e0eadb 0,transparent 52%),radial-gradient(ellipse at 0% 80%,#fff4d8 0,transparent 54%)}
+.christmas-magic .sidebar,.christmas-magic .login-shell>aside{background:radial-gradient(ellipse at 0% 0%,#376c50,transparent 65%),linear-gradient(165deg,#163d32,#102c29)}
+.christmas-magic .sidebar nav button.active{background:#ffffff1a;box-shadow:inset 0 0 0 1px #e6c57845}
+.christmas-magic .sidebar nav button.active:before{background:#e8c67b}
+.christmas-magic .welcome-panel{background:radial-gradient(ellipse at 95% 20%,#f6dfad80,transparent 55%),linear-gradient(115deg,#e6f0e5,#fff9e9);border:1px solid #d5dfc4;box-shadow:0 10px 30px #244c3510}
+.christmas-magic h1,.christmas-magic .day-header h3{color:#214f3c}
+.christmas-magic .panel{border-color:#dce4d6;box-shadow:0 6px 24px #20452c0a}
+.christmas-magic button.primary{background:#a62e3c;border-color:#a62e3c;color:white}
+.christmas-magic button.primary:hover{background:#8c2632}
+.christmas-magic .topbar{background:#fffdf6f5;border-bottom-color:#dddfce}
+.christmas-magic .bottom-nav button.active{background:#e2eee3;color:#23593f}
+.christmas-snow{position:fixed;inset:0;z-index:25;pointer-events:none!important;contain:strict}
+.christmas-lights{position:fixed;left:0;right:0;top:-8px;height:24px;z-index:26;display:flex;justify-content:space-around;border-top:2px solid #183d2d;pointer-events:none!important;overflow:hidden}
+.christmas-lights i{display:block;width:8px;height:14px;border-radius:35% 35% 50% 50%;position:relative;margin-top:8px;background:#d74147;box-shadow:0 2px 12px #dc6d6d99;animation:sgp-christmas-glow 4s ease-in-out infinite alternate}
+.christmas-lights i:nth-child(4n+2){background:#f2d47d;box-shadow:0 2px 12px #efcf7299;transform:rotate(12deg)}
+.christmas-lights i:nth-child(4n+3){background:#60ad81;box-shadow:0 2px 12px #66b38399;transform:rotate(-12deg)}
+.christmas-lights i:nth-child(4n){background:#c9e6ef;box-shadow:0 2px 12px #a8d7e999}
+.christmas-lights i:before{content:'';position:absolute;left:2px;top:-5px;width:4px;height:6px;background:#254331;border-radius:1px}
+.christmas-ornaments{position:fixed;right:12px;top:66px;display:flex;gap:12px;align-items:flex-start;height:130px;z-index:2;pointer-events:none!important}
+.christmas-ornaments i{display:block;width:24px;height:29px;border-radius:50%;margin-top:42px;background:radial-gradient(circle at 30% 25%,#fff8,transparent 36%),linear-gradient(115deg,#dd5260,#9b2036);box-shadow:inset -3px -4px 8px #0002,0 3px 8px #73302615;position:relative}
+.christmas-ornaments i:before{content:'';position:absolute;width:1px;height:42px;background:#ba975b;left:50%;bottom:100%}
+.christmas-ornaments i:after{content:'';position:absolute;width:8px;height:5px;border-radius:2px;background:#c9a764;left:8px;top:-3px}
+.christmas-ornaments i:nth-child(2){margin-top:68px;background:radial-gradient(circle at 30% 25%,#fff9,transparent 36%),linear-gradient(115deg,#f3d996,#b78c3f)}
+.christmas-ornaments i:nth-child(2):before{height:68px}
+.christmas-ornaments i:nth-child(3){margin-top:28px;background:radial-gradient(circle at 30% 25%,#fff9,transparent 36%),linear-gradient(115deg,#69a788,#245b48)}
+.christmas-ornaments i:nth-child(3):before{height:28px}
+@keyframes sgp-christmas-glow{from{filter:brightness(.88)}to{filter:brightness(1.18)}}
+@media(max-width:800px){.christmas-lights{height:21px}.christmas-lights i{width:6px;height:11px}.christmas-ornaments{right:7px;top:65px;opacity:.65}.christmas-ornaments i{width:18px;height:22px}.christmas-ornaments i:after{left:5px}.christmas-ornaments i:nth-child(n+2){display:none}}
+@media(prefers-reduced-motion:reduce){.christmas-lights i{animation:none}.christmas-snow{display:none}}
+@media print{.christmas-snow,.christmas-lights,.christmas-ornaments{display:none!important}}
+.christmas-magic .main,.christmas-magic .login-shell{background-size:auto;background-repeat:no-repeat;background-attachment:fixed}
