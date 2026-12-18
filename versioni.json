@@ -5,6 +5,19 @@
   ],
   "releases": [
     {
+      "version": "1.28",
+      "date": "2026-12-18",
+      "title": "Accumulo neve corretto, senza palline",
+      "commit": null,
+      "changes": [
+        "Rimosse le palline natalizie.",
+        "Accumulo neve piu visibile dopo pochi secondi, fino a 14 pixel sopra i bordi.",
+        "La neve resta durante i cambi di altezza dello schermo Android; rilevamento corretto sui riquadri con angoli arrotondati.",
+        "Conservati caduta, interazione, luci e disattivazione il 31 dicembre."
+      ],
+      "webUpdates": []
+    },
+    {
       "version": "1.27",
       "date": "2026-12-18",
       "title": "Natale e neve interattiva su Android",
